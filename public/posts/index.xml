@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on RyFy Tech Blog</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on RyFy Tech Blog</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>Copy, _right?_ :thinking_face:</copyright>
+    <lastBuildDate>Sun, 17 Aug 2025 10:32:22 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Rust on Embedded Is Interesting</title>
+      <link>http://localhost:1313/posts/2025-08-17-08-32-why-rust-on-embedded-is-interesting/</link>
+      <pubDate>Sun, 17 Aug 2025 10:32:22 +0200</pubDate>
+      <guid>http://localhost:1313/posts/2025-08-17-08-32-why-rust-on-embedded-is-interesting/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
